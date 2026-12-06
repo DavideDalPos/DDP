@@ -22,3 +22,6 @@ logs
 .env
 .env.*
 !.env.example
+
+# Overleaf downloads for `npm run cv` (zip + PDF), not committed
+cv-source/

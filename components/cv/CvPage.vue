@@ -31,7 +31,7 @@
           <ol class="mt-6 divide-y divide-line border-y border-line">
             <li v-for="job in sortedJobs" :key="`${job.id}-${job.title}`" class="row">
               <span class="years">
-                {{ job.start }}–{{ job.end === 'Present' ? '' : job.end }}
+                {{ job.start }}<template v-if="job.end !== job.start">–{{ job.end === 'Present' ? '' : job.end }}</template>
                 <span v-if="job.end === 'Present'" class="current">Current</span>
               </span>
               <div>

@@ -30,13 +30,26 @@ To check the published version locally: `npx nuxt build --preset github_pages &&
 | Home page sections | `components/Home/` |
 | News | `content/news/<year>/*.md` |
 | Publications | `content/publications/<year>/*.md` |
-| CV jobs, education, awards, funding | `components/cv/*Data.js` |
+| CV jobs, education, awards, funding, CV PDF | From Overleaf with `npm run cv` (see below); job descriptions in `components/cv/cvExtras.js` |
 | Species described | `components/Species/SpeciesData.js` |
 | Collaborators | `components/Network/Collaborators/*.js` |
 | Colours and fonts | `assets/css/vars.css` |
 
 The old addresses `/research/systematics`, `/research/evolution` and `/research/collection`
 redirect to the new pillar pages.
+
+## Updating the CV
+
+The CV is written once, in Overleaf. To update the website:
+
+1. In Overleaf: **File → Download as source (.zip)** and **Download PDF**.
+2. Save both in `cv-source/` (not committed; the newest .zip and .pdf are used).
+3. `npm run cv` reads Academic Education, Professional Experience, Awards & Honors and
+   Funding – Awarded from the LaTeX into `components/cv/cvData.json`, and copies the PDF to
+   `public/PDFs/Davide_Dal_Pos_CV.pdf`. `npm run cv -- --dry-run` only shows what it read.
+4. Check `/cv` with `npm run dev`, then commit and push.
+
+The Expertise list on the CV page is web-only (in `CvPage.vue`).
 
 ## Design
 

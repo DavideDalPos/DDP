@@ -1,0 +1,282 @@
+{
+  "source": "Davide_Dal_Pos_CV.zip",
+  "updated": "2026-12-06",
+  "education": [
+    {
+      "degree": "Ph.D. in Integrative and Conservation Biology",
+      "institution": "University of Central Florida",
+      "year": "2025",
+      "date": "August 2025",
+      "title": "Morphology, Evolution, and Host-Driven Convergence in Ichneumonidae (Hymenoptera, Ichneumonoidea)",
+      "advisor": "Dr. Barbara J. Sharanowski",
+      "honours": ""
+    },
+    {
+      "degree": "Master's degree in Natural Sciences",
+      "institution": "University of Padua, Italy",
+      "year": "2016",
+      "date": "December 2016",
+      "title": "Ichneumonidae (Hymenoptera) as Bioindicators: The Case Study of Berici Hills",
+      "advisor": "Dr. Lucio Bonato & Dr. Daniele Sommaggio",
+      "honours": "Summa Cum Laude"
+    },
+    {
+      "degree": "Bachelor's degree in Science & Technology for Nature",
+      "institution": "University of Pavia, Italy",
+      "year": "2013",
+      "date": "April 2013",
+      "title": "Fruition in Parks with Animals (in Italian)",
+      "advisor": "Dr. Riccardo Groppali",
+      "honours": "Summa Cum Laude"
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Director",
+      "institution": "Enns Entomology Museum, Columbia",
+      "start": "2026",
+      "end": "Present"
+    },
+    {
+      "title": "Assistant Professor",
+      "institution": "University of Missouri, Columbia",
+      "start": "2026",
+      "end": "Present"
+    },
+    {
+      "title": "Postdoctoral Scholar",
+      "institution": "University of Central Florida, Orlando",
+      "start": "2025",
+      "end": "2026"
+    },
+    {
+      "title": "Lecturer",
+      "institution": "University of Central Florida, Orlando",
+      "start": "2025",
+      "end": "2026"
+    },
+    {
+      "title": "Digital Collections Manager",
+      "institution": "University of Central Florida Collection (UCFC), Orlando",
+      "start": "2024",
+      "end": "Present"
+    },
+    {
+      "title": "Research Associate",
+      "institution": "Broward College, Davie",
+      "start": "2022",
+      "end": "Present"
+    },
+    {
+      "title": "Research Associate",
+      "institution": "Florida State Collection of Arthropods, Gainesville",
+      "start": "2021",
+      "end": "Present"
+    },
+    {
+      "title": "Research Associate",
+      "institution": "University of Central Florida Collection (UCFC), Orlando",
+      "start": "2019",
+      "end": "Present"
+    },
+    {
+      "title": "Teaching Associate",
+      "institution": "University of Central Florida, Orlando",
+      "start": "2019",
+      "end": "2025"
+    },
+    {
+      "title": "Research Associate",
+      "institution": "Natural History Museum of Venice, Italy",
+      "start": "2018",
+      "end": "Present"
+    },
+    {
+      "title": "Teaching Assistant",
+      "institution": "University of Central Florida, Orlando",
+      "start": "2018",
+      "end": "2019"
+    },
+    {
+      "title": "Mosquito Control",
+      "institution": "DEFOR Company, Follina (TV), Italy",
+      "start": "2016",
+      "end": "2016"
+    },
+    {
+      "title": "Assistant Curator",
+      "institution": "Natural History Museum Giancarlo Ligabue, Venice, Italy",
+      "start": "2015",
+      "end": "2018"
+    }
+  ],
+  "awards": [
+    {
+      "name": "SysEB Snodgrass Memorial Research Award",
+      "org": "Entomological Society of America (ESA)",
+      "year": 2026,
+      "term": "Fall",
+      "value": 750,
+      "reason": "Outstanding doctoral research in arthropod morphology"
+    },
+    {
+      "name": "UCF Biology Outstanding Ph.D. Student",
+      "org": "University of Central Florida",
+      "year": 2026,
+      "term": "Spring",
+      "value": null,
+      "type": "Plaque recognition only",
+      "reason": "Excellence in Research, Teaching & Service"
+    },
+    {
+      "name": "UCF Biology Excellence in Research Award",
+      "org": "University of Central Florida",
+      "year": 2024,
+      "term": "Spring",
+      "value": 200,
+      "reason": "Excellence in Research"
+    },
+    {
+      "name": "Best Student Presentation",
+      "org": "Hymathon 2023, Online",
+      "year": 2023,
+      "term": "Fall",
+      "value": 200,
+      "reason": "Best student presentation in North America"
+    },
+    {
+      "name": "Best Student Presentation",
+      "org": "2023 ESA Meeting",
+      "year": 2023,
+      "term": "Fall",
+      "value": 74,
+      "additional": "2024 Membership",
+      "reason": "Best student presentation in the Morphology 2 Section (SysBE)"
+    },
+    {
+      "name": "UCF Excellence in Teaching by GTA",
+      "org": "University of Central Florida",
+      "year": 2022,
+      "term": "Spring",
+      "value": 1500,
+      "reason": "Excellence in Teaching by a GTA"
+    },
+    {
+      "name": "UCF COS Excellence in Teaching by GTA",
+      "org": "University of Central Florida",
+      "year": 2022,
+      "term": "Spring",
+      "value": 250,
+      "reason": "COS Excellence in Teaching by a GTA"
+    },
+    {
+      "name": "Best Photograph",
+      "org": "University of Central Florida",
+      "year": 2021,
+      "term": "Spring",
+      "value": null,
+      "type": "One year exposition in common hall",
+      "reason": "Best photograph in Animal Section"
+    },
+    {
+      "name": "Summa Cum Laude",
+      "org": "University of Padua, Italy",
+      "year": 2016,
+      "term": "Spring",
+      "value": null,
+      "type": "Master's degree Summa Cum Laude",
+      "reason": "Excellence for Master's degree"
+    },
+    {
+      "name": "Summa Cum Laude",
+      "org": "University of Pavia, Italy",
+      "year": 2013,
+      "term": "Fall",
+      "value": null,
+      "type": "Bachelor's degree Summa Cum Laude",
+      "reason": "Excellence for Bachelor's degree"
+    }
+  ],
+  "funding": [
+    {
+      "name": "UCF Open Access Publishing Fund",
+      "org": "University of Central Florida",
+      "year": 2024,
+      "term": "Fall",
+      "value": 1500,
+      "reason": "Funding for open access publishing"
+    },
+    {
+      "name": "UCF Graduate Presentation Fellowship",
+      "org": "University of Central Florida",
+      "year": 2024,
+      "term": "Fall",
+      "value": 500,
+      "reason": "Funding for travel to 2024 ESA meeting"
+    },
+    {
+      "name": "UCF Dean’s Doctoral Fellowship",
+      "org": "University of Central Florida",
+      "year": 2023,
+      "term": "Fall",
+      "value": 5000,
+      "reason": "Academic accomplishments & teaching excellence"
+    },
+    {
+      "name": "UCF Graduate Presentation Fellowship",
+      "org": "University of Central Florida",
+      "year": 2023,
+      "term": "Fall",
+      "value": 500,
+      "reason": "Funding for travel to 2023 ESA meeting"
+    },
+    {
+      "name": "UCF Open Access Publishing Fund",
+      "org": "University of Central Florida",
+      "year": 2023,
+      "term": "Summer",
+      "value": 1500,
+      "reason": "Publishing in Open Access Scientific Journal"
+    },
+    {
+      "name": "Visiting Taxonomist Grant",
+      "org": "Essig Museum, UC Berkeley",
+      "year": 2023,
+      "term": "Spring",
+      "value": 1000,
+      "reason": "Sorting Ichneumonidae for the entomological collection"
+    },
+    {
+      "name": "ECN Workshop Travel Award",
+      "org": "ECN & ESA",
+      "year": 2022,
+      "term": "Summer",
+      "value": 1000,
+      "reason": "Attending the Entomological Collection Management Workshop"
+    },
+    {
+      "name": "NSF s-STEM Travel Support",
+      "org": "Broward College",
+      "year": 2022,
+      "term": "Spring",
+      "value": 2000,
+      "reason": "Awarded via Broward College to support the Spring 2022 Workshop Series"
+    },
+    {
+      "name": "Biology Department Travel Award",
+      "org": "University of Central Florida",
+      "year": 2022,
+      "term": "Spring",
+      "value": 300,
+      "reason": "Insect Dissection Training with István Mikó (UNH)"
+    },
+    {
+      "name": "Graduate Student Travel Funding",
+      "org": "University of Central Florida",
+      "year": 2022,
+      "term": "Spring",
+      "value": 800,
+      "reason": "Presenting at International Congress of Entomology (ICE) (suspended due to COVID)"
+    }
+  ]
+}
