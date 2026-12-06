@@ -14,7 +14,6 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import zlib from 'node:zlib'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -27,45 +26,9 @@ const die = (msg) => {
   console.error(`\n✗ ${msg}\n`)
   process.exit(1)
 }
-const newest = (ext) =>
-  fs.existsSync(SRC)
-    ? fs
-        .readdirSync(SRC)
-        .filter((f) => f.toLowerCase().endsWith(ext))
-        .map((f) => ({ f: path.join(SRC, f), t: fs.statSync(path.join(SRC, f)).mtimeMs }))
-        .sort((a, b) => b.t - a.t)[0]
-    : null
-
-// ── Minimal .zip reader (Overleaf zips use "stored" or "deflate") ──────────
-function readZip(file) {
-  const buf = fs.readFileSync(file)
-  let eocd = -1
-  for (let i = buf.length - 22; i >= Math.max(0, buf.length - 65557); i--) {
-    if (buf.readUInt32LE(i) === 0x06054b50) {
-      eocd = i
-      break
-    }
-  }
-  if (eocd < 0) die(`${path.basename(file)} is not a zip file`)
-  const count = buf.readUInt16LE(eocd + 10)
-  let p = buf.readUInt32LE(eocd + 16)
-  const files = {}
-  for (let n = 0; n < count; n++) {
-    const method = buf.readUInt16LE(p + 10)
-    const size = buf.readUInt32LE(p + 20)
-    const nameLen = buf.readUInt16LE(p + 28)
-    const extraLen = buf.readUInt16LE(p + 30)
-    const commentLen = buf.readUInt16LE(p + 32)
-    const local = buf.readUInt32LE(p + 42)
-    const name = buf.toString('utf8', p + 46, p + 46 + nameLen)
-    p += 46 + nameLen + extraLen + commentLen
-    if (name.endsWith('/') || !/\.(tex|sty)$/i.test(name)) continue
-    const start = local + 30 + buf.readUInt16LE(local + 26) + buf.readUInt16LE(local + 28)
-    const raw = buf.subarray(start, start + size)
-    files[name.replace(/\\/g, '/')] = (method === 8 ? zlib.inflateRawSync(raw) : raw).toString('utf8')
-  }
-  return files
-}
+import { readZip as readZipFiles, newestIn } from './cv-lib.mjs'
+const readZip = (f) => readZipFiles(f, /\.(tex|sty)$/i)
+const newest = (ext) => newestIn(SRC, ext)
 
 // ── LaTeX helpers ────────────────────────────────────────────────────────
 const stripComments = (s) => s.replace(/(^|[^\\])%.*$/gm, '$1')

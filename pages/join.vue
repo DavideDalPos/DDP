@@ -3,7 +3,7 @@
     <LabPageHero
       kicker="Join the lab"
       title="Join the lab"
-      lede="The EPIC Lab is recruiting graduate students and undergraduate researchers, and welcomes postdoctoral and visiting researchers. Projects combine specimens, imaging and data, and are built around each person’s interests."
+      lede="The EPIC Lab welcomes inquiries from prospective graduate students, undergraduate researchers, and postdoctoral and visiting researchers. Openings depend on funding and space. Projects combine specimens, imaging and data, and are built around each person’s interests."
     >
       <a href="#positions" class="btn btn-primary" @click.prevent="scrollTo('positions')">Positions <span class="arrow">↓</span></a>
       <a :href="mailto('Joining the EPIC Lab')" class="btn btn-ghost text-ink hover:bg-ink hover:text-white">Contact Davide</a>

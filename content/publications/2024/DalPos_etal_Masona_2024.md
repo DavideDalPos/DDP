@@ -22,7 +22,7 @@ authors:
 
   - first_name: 'Abigail P.'
     last_name: 'Martens'
-    affiliation: 'Department of Agronomy, Horticulture, and Plant Science, South Dakota State University, Brookings, SD 57007, USA''
+    affiliation: 'Department of Agronomy, Horticulture, and Plant Science, South Dakota State University, Brookings, SD 57007, USA'
     orcid: 'https://orcid.org/0000-0002-5331-6979'
 
 

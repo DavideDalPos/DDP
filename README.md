@@ -23,6 +23,7 @@ To check the published version locally: `npx nuxt build --preset github_pages &&
 
 | What | File |
 | --- | --- |
+| Page descriptions for search results and link previews | `utils/pageDescriptions.js` |
 | Lab name, email, division, museum link, the four pillars, resources | `components/Lab/labData.js` |
 | Lab members (People page) | `components/Lab/people.js` |
 | Research pages | `pages/research/exploration.vue`, `phenomics.vue`, `informatics.vue`, `conservation.vue` |
@@ -32,7 +33,7 @@ To check the published version locally: `npx nuxt build --preset github_pages &&
 | Publications | `content/publications/<year>/*.md` |
 | CV jobs, education, awards, funding, CV PDF | From Overleaf with `npm run cv` (see below); job descriptions in `components/cv/cvExtras.js` |
 | Species described | `components/Species/SpeciesData.js` |
-| Collaborators | `components/Network/Collaborators/*.js` |
+| Collaborators | Co-authors: automatic (`npm run cv`); others, projects, fixes: `components/Network/Collaborators/people.js` |
 | Colours and fonts | `assets/css/vars.css` |
 
 The old addresses `/research/systematics`, `/research/evolution` and `/research/collection`
@@ -47,6 +48,16 @@ The CV is written once, in Overleaf. To update the website:
 3. `npm run cv` reads Academic Education, Professional Experience, Awards & Honors and
    Funding – Awarded from the LaTeX into `components/cv/cvData.json`, and copies the PDF to
    `public/PDFs/Davide_Dal_Pos_CV.pdf`. `npm run cv -- --dry-run` only shows what it read.
+   It then also:
+   - adds every paper in the CV's `papers.bib` that is not on the site yet to
+     `content/publications/<year>/`, filled from Crossref (authors, ORCID, affiliations,
+     abstract). Check the new file: topic tags under `category:`, and the PDF in
+     `public/PDFs/<year>/` with the same name as the .md file. A new paper also
+     appears in News by itself (`utils/newsFeed.js`).
+   - updates the Network map: every co-author of a paper on the site is added
+     (`components/Network/Collaborators/coauthors.json`), placed at their institution
+     via OpenStreetMap. People who are not co-authors, active projects and corrected
+     positions go in `components/Network/Collaborators/people.js`.
 4. Check `/cv` with `npm run dev`, then commit and push.
 
 The Expertise list on the CV page is web-only (in `CvPage.vue`).

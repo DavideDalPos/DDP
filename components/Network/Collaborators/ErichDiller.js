@@ -1,8 +1,0 @@
-export default {
-  name: 'Erich Diller',
-  lat: 48.1646, 
-  lng: 11.4813,
-  active: false,
-  institution: 'Zoologische Staatssammlung München',
-  published: true,
-}

@@ -5,7 +5,7 @@
         <p v-reveal class="kicker">Opportunities</p>
         <h2 v-reveal="60" class="mt-5 text-4xl font-semibold leading-tight">Join the lab</h2>
         <p v-reveal="120" class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-          The lab is recruiting graduate students and undergraduate researchers, and welcomes postdoctoral and
+          The lab welcomes inquiries from prospective graduate students, undergraduate researchers, and postdoctoral and
           visiting researchers interested in taxonomy, phenomics, biodiversity informatics and collections.
         </p>
       </div>

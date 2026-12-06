@@ -8,7 +8,7 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "cv": "node scripts/cv-sync.mjs"
+    "cv": "node scripts/cv-sync.mjs && node scripts/pubs-sync.mjs && node scripts/network-sync.mjs"
   },
   "dependencies": {
     "@nuxt/content": "^3.6.3",

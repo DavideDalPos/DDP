@@ -3,7 +3,7 @@
     <LabPageHero
       kicker="The lab"
       title="People"
-      lede="The EPIC Lab is based at the Enns Entomology Museum, University of Missouri. The lab was established in 2026 and is currently recruiting its first members."
+      lede="The EPIC Lab is based at the Enns Entomology Museum, University of Missouri. The lab was established in 2026."
     />
 
     <!-- PI -->
@@ -69,9 +69,9 @@
 
     <!-- Open seats -->
     <section class="mx-auto max-w-[92rem] px-5 pb-20 lg:px-8">
-      <h2 v-reveal class="text-3xl font-semibold">{{ members.length ? 'Open positions' : 'Lab members' }}</h2>
+      <h2 v-reveal class="text-3xl font-semibold">Joining the lab</h2>
       <p v-reveal="60" class="mt-3 max-w-2xl text-muted">
-        The lab is recruiting graduate students and undergraduate researchers, and welcomes postdoctoral fellowship applicants. See the positions page for details.
+        We welcome inquiries from prospective graduate students, undergraduate researchers and postdoctoral fellowship applicants. Openings depend on funding and space, so please get in touch to ask about current availability.
       </p>
       <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         <NuxtLink
