@@ -1,7 +1,7 @@
 <template>
   <section class="mx-auto max-w-[92rem] px-5 pb-24 lg:px-8">
     <!-- Summary -->
-    <dl class="grid grid-cols-2 gap-x-6 gap-y-8 border-b border-line py-12 sm:grid-cols-4">
+    <dl class="grid grid-cols-2 gap-x-6 gap-y-8 border-b border-line py-12 sm:grid-cols-3 lg:grid-cols-5">
       <div v-for="s in summary" :key="s.label" class="border-l border-ink/20 pl-4">
         <dt class="text-xs font-semibold uppercase tracking-[0.12em] text-muted">{{ s.label }}</dt>
         <dd class="mt-1 font-display text-4xl font-semibold">{{ s.value }}</dd>
@@ -20,14 +20,46 @@
           :aria-pressed="layers[l.key]"
           @click="toggle(l.key)"
         >
-          <span class="inline-block h-3 w-3 border-2" :class="l.swatch" />
+          <span v-if="l.key === 'links'" class="inline-block h-0.5 w-4 bg-accent" />
+          <span v-else class="inline-block h-3 w-3 border-2" :class="l.swatch" />
           {{ l.label }} <span class="text-muted">({{ l.count }})</span>
         </button>
       </div>
-      <p class="text-sm text-muted">Click a marker for details.</p>
+      <p class="text-sm text-muted"><span class="font-semibold text-accent-deep">Copper lines</span>: active collaborations · click a marker for details</p>
     </div>
-    <div class="relative z-0 mt-4 overflow-hidden rounded-md border border-line">
-      <div ref="mapEl" class="h-[58vh] min-h-[420px] w-full bg-paper-2" />
+    <div class="mt-4 grid gap-4 lg:grid-cols-12">
+      <div class="relative z-0 overflow-hidden rounded-md border border-line lg:col-span-9">
+        <div ref="mapEl" class="h-[58vh] min-h-[420px] w-full bg-paper-2" />
+      </div>
+
+      <!-- Countries -->
+      <div class="flex flex-col rounded-md border border-line bg-white lg:col-span-3 lg:h-[58vh] lg:min-h-[420px]">
+        <div class="flex items-baseline justify-between border-b border-line px-4 py-3">
+          <h2 class="text-sm font-semibold uppercase tracking-[0.12em]">Countries</h2>
+          <button
+            v-if="country"
+            type="button"
+            class="text-xs font-semibold text-accent-deep underline underline-offset-4"
+            @click="selectCountry('')"
+          >Show all</button>
+          <span v-else class="text-xs text-muted">{{ countries.length }}</span>
+        </div>
+        <ul class="max-h-72 flex-1 overflow-y-auto py-1 lg:max-h-none" aria-label="Collaborators by country">
+          <li v-for="c in countries" :key="c.name">
+            <button
+              type="button"
+              class="country group flex w-full items-center gap-3 px-4 py-1.5 text-left text-sm"
+              :class="country === c.name ? 'is-on' : country ? 'opacity-45 hover:opacity-100' : ''"
+              :aria-pressed="country === c.name"
+              @click="selectCountry(country === c.name ? '' : c.name)"
+            >
+              <span class="min-w-0 flex-1 truncate group-hover:text-accent-deep">{{ c.name }}</span>
+              <span class="bar" :style="{ width: `${Math.max(6, (c.n / countries[0].n) * 56)}px` }" aria-hidden="true" />
+              <span class="w-5 shrink-0 text-right tabular-nums text-xs text-muted">{{ c.n }}</span>
+            </button>
+          </li>
+        </ul>
+      </div>
     </div>
 
     <!-- Lists -->
@@ -84,21 +116,33 @@ const ACCENT = '#8c5e2a'
 const summary = computed(() => [
   { label: 'Collaborators', value: collaborators.length },
   { label: 'Their institutions', value: new Set(collaborators.map((c) => c.institution?.trim()).filter(Boolean)).size },
+  { label: 'Countries', value: countries.value.length },
   { label: 'Active projects', value: collaborators.filter((c) => c.active).length },
   { label: 'Affiliations', value: institutions.length }
 ])
 
-const layers = reactive({ people: true, places: true })
+const layers = reactive({ links: true, people: true, places: true })
 const layerButtons = computed(() => [
+  { key: 'links', label: 'Connections', count: collaborators.length, swatch: '' },
   { key: 'people', label: 'Collaborators', count: collaborators.length, swatch: 'rounded-full border-ink bg-ink/80' },
   { key: 'places', label: 'Institutional affiliations', count: institutions.length, swatch: 'border-accent bg-white' }
 ])
 
+// Countries, most collaborators first
+const countries = computed(() => {
+  const n = new Map()
+  for (const c of collaborators) if (c.country) n.set(c.country, (n.get(c.country) || 0) + 1)
+  return [...n].map(([name, k]) => ({ name, n: k })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name))
+})
+const country = ref('')
+
 const query = ref('')
 const shownCollaborators = computed(() => {
   const q = query.value.toLowerCase().trim()
-  const list = [...collaborators].sort((a, b) => lastName(a.name).localeCompare(lastName(b.name)))
-  return q ? list.filter((c) => `${c.name} ${c.institution}`.toLowerCase().includes(q)) : list
+  const list = [...collaborators]
+    .filter((c) => !country.value || c.country === country.value)
+    .sort((a, b) => lastName(a.name).localeCompare(lastName(b.name)))
+  return q ? list.filter((c) => `${c.name} ${c.institution} ${c.country || ''}`.toLowerCase().includes(q)) : list
 })
 const sortedInstitutions = computed(() => [...institutions].sort((a, b) => a.name.localeCompare(b.name)))
 function lastName(n) {
@@ -120,7 +164,53 @@ function placePopup(i) {
 }
 
 const mapEl = ref(null)
-let L, map, peopleLayer, placesLayer
+let L, map, peopleLayer, placesLayer, linksLayer
+const arcs = []
+
+// Line style; with a country selected, its lines stand out and the rest fade
+function arcStyle(p, sel) {
+  if (sel && !p.countries.has(sel)) return { color: INK, weight: 1, opacity: 0.05 }
+  if (sel) return { color: p.active ? ACCENT : INK, weight: 2.2, opacity: 0.85 }
+  return { color: p.active ? ACCENT : INK, weight: p.active ? 1.8 : 1, opacity: p.active ? 0.75 : 0.22 }
+}
+
+function selectCountry(name) {
+  country.value = name
+  if (!map) return
+  for (const a of arcs) a.line.setStyle(arcStyle(a.place, name))
+  peopleLayer.clearLayers()
+  const shown = collaborators.filter((c) => !name || c.country === name)
+  for (const c of shown) {
+    const m = markerFor.get(c)
+    if (m) peopleLayer.addLayer(m)
+  }
+  if (!layers.people) toggle('people')
+  const pts = (name ? shown : [...collaborators, ...institutions]).map((p) => [p.lat, p.lng])
+  if (pts.length) map.flyToBounds(pts, { padding: [40, 40], maxZoom: name ? 6 : 4, duration: 0.8 })
+}
+
+// The lab, where the connections start
+const HOME = { name: 'EPIC Lab · Enns Entomology Museum', lat: 38.9404, lng: -92.3277 }
+
+// A gentle curve from HOME to a point: a quadratic Bézier in lat/lng, bowed to one side
+function arc(to, steps = 40) {
+  const [y0, x0] = [HOME.lat, HOME.lng]
+  const [y1, x1] = [to.lat, to.lng]
+  const dx = x1 - x0
+  const dy = y1 - y0
+  const d = Math.hypot(dx, dy)
+  if (d < 0.5) return null // same city: no line
+  const k = Math.min(0.22, 6 / Math.sqrt(d)) * d // bow: smaller for long lines
+  const cx = (x0 + x1) / 2 - (dy / d) * k
+  const cy = (y0 + y1) / 2 + (dx / d) * k
+  const pts = []
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps
+    const u = 1 - t
+    pts.push([u * u * y0 + 2 * u * t * cy + t * t * y1, u * u * x0 + 2 * u * t * cx + t * t * x1])
+  }
+  return pts
+}
 const markerFor = new Map()
 
 onMounted(async () => {
@@ -167,6 +257,33 @@ onMounted(async () => {
     placesLayer.addLayer(m)
   }
 
+  // Connections: one line per place (several people in one city share it);
+  // copper for places with an active collaboration
+  linksLayer = L.layerGroup()
+  const places = new Map()
+  for (const c of collaborators) {
+    const key = `${c.lat.toFixed(2)},${c.lng.toFixed(2)}`
+    const p = places.get(key) || { lat: c.lat, lng: c.lng, active: false, countries: new Set() }
+    p.active ||= Boolean(c.active)
+    if (c.country) p.countries.add(c.country)
+    places.set(key, p)
+  }
+  const sorted = [...places.values()].sort((a, b) => a.active - b.active) // active lines on top
+  for (const p of sorted) {
+    const pts = arc(p)
+    if (!pts) continue
+    const line = L.polyline(pts, { ...arcStyle(p, ''), interactive: false, smoothFactor: 1 }).addTo(linksLayer)
+    arcs.push({ line, place: p })
+  }
+  L.marker([HOME.lat, HOME.lng], {
+    icon: L.divIcon({ className: '', html: '<div class="home"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }),
+    title: HOME.name,
+    zIndexOffset: 1000
+  })
+    .bindPopup(`<div class="pop"><b>EPIC Lab</b><span>Enns Entomology Museum, University of Missouri, Columbia</span></div>`)
+    .addTo(linksLayer)
+
+  map.addLayer(linksLayer)
   map.addLayer(peopleLayer)
   map.addLayer(placesLayer)
   const pts = [...collaborators, ...institutions].map((p) => [p.lat, p.lng])
@@ -178,7 +295,7 @@ onBeforeUnmount(() => map?.remove())
 
 function toggle(key) {
   layers[key] = !layers[key]
-  const layer = key === 'people' ? peopleLayer : placesLayer
+  const layer = { people: peopleLayer, places: placesLayer, links: linksLayer }[key]
   if (!map || !layer) return
   layers[key] ? map.addLayer(layer) : map.removeLayer(layer)
 }
@@ -206,6 +323,29 @@ function focus(item) {
   background: rgb(21 23 28 / 0.85);
   border: 2px solid #fff;
   box-shadow: 0 0 0 1px rgb(21 23 28 / 0.4);
+}
+.country.is-on {
+  background: var(--color-paper-2);
+  font-weight: 600;
+}
+.country .bar {
+  height: 4px;
+  border-radius: 2px;
+  background: rgb(21 23 28 / 0.25);
+}
+.country.is-on .bar,
+.country:hover .bar {
+  background: #8c5e2a;
+}
+:deep(.home) {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #8c5e2a;
+  border: 3px solid #fff;
+  box-shadow:
+    0 0 0 1px rgb(110 74 34 / 0.6),
+    0 0 0 6px rgb(140 94 42 / 0.18);
 }
 :deep(.sq) {
   width: 14px;

@@ -20,7 +20,7 @@ const fromPeople = people.map((p) => {
 
 const fromPapers = coauthors
   .filter((c) => !listed.has(c.key) && Number.isFinite(c.lat) && Number.isFinite(c.lng))
-  .map((c) => ({ name: c.name, institution: c.institution, lat: c.lat, lng: c.lng, active: false, published: true }))
+  .map((c) => ({ name: c.name, institution: c.institution, country: c.country || '', lat: c.lat, lng: c.lng, active: false, published: true }))
 
 export const collaborators = [...fromPeople, ...fromPapers]
 

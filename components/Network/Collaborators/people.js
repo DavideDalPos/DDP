@@ -13,6 +13,7 @@
 // {
 //   name: 'Jane Doe',
 //   institution: 'University of Somewhere',
+//   country: 'United States',
 //   lat: 38.94, lng: -92.33,
 //   active: true,
 //   projects: [{ name: 'Project title', url: 'https://…' }]
@@ -23,6 +24,7 @@ export const people = [
   {
     name: 'Mabel Alvarado',
     institution: 'Museo de Historia Natural, UNMSM',
+    country: 'Peru',
     lat: -12.0773,
     lng: -77.0369,
     published: true,
@@ -30,6 +32,7 @@ export const people = [
   {
     name: 'Rodrigo de Oliveira Araujo',
     institution: 'Universidad Católica del Maule',
+    country: 'Chile',
     lat: -35.4359,
     lng: -71.6218,
     published: true,
@@ -37,6 +40,7 @@ export const people = [
   {
     name: 'Davide Badano',
     institution: 'National Biodiversity Future Center, Palermo, Italy',
+    country: 'Italy',
     lat: 38.1183,
     lng: 13.3691,
     published: true,
@@ -44,6 +48,7 @@ export const people = [
   {
     name: 'Alena Sucháčková Bartoňová',
     institution: 'Biology Centre of the Czech Academy of Sciences',
+    country: 'Czechia',
     lat: 48.9777,
     lng: 14.4476,
     published: true,
@@ -51,6 +56,7 @@ export const people = [
   {
     name: 'Rachel Behm',
     institution: 'University of Central Florida',
+    country: 'United States',
     lat: 28.6015,
     lng: -81.2009,
     active: true,
@@ -61,6 +67,7 @@ export const people = [
   {
     name: 'Andrew Bennett',
     institution: 'Canadian National Collection of Insects (CNCI)',
+    country: 'Canada',
     lat: 45.383,
     lng: -75.713,
     published: true,
@@ -68,6 +75,7 @@ export const people = [
   {
     name: 'Gavin R. Broad',
     institution: 'The Natural History Museum',
+    country: 'United Kingdom',
     lat: 51.4967,
     lng: -0.17637,
     active: true,
@@ -79,6 +87,7 @@ export const people = [
   {
     name: 'Virgilio Caleca',
     institution: 'University of Palermo',
+    country: 'Italy',
     lat: 38.1046,
     lng: 13.3493,
     published: true,
@@ -86,6 +95,7 @@ export const people = [
   {
     name: 'Stefano Cantone',
     institution: 'University of Roma Tre',
+    country: 'Italy',
     lat: 41.8619,
     lng: 12.4795,
     published: true,
@@ -93,6 +103,7 @@ export const people = [
   {
     name: 'James Carpenter',
     institution: 'American Museum of Natural History (AMNH)',
+    country: 'United States',
     lat: 40.7812,
     lng: -73.9665,
     published: true,
@@ -100,6 +111,7 @@ export const people = [
   {
     name: 'Brandon Claridge',
     institution: 'Utah State University',
+    country: 'United States',
     lat: 41.7451,
     lng: -111.8097,
     published: true,
@@ -107,6 +119,7 @@ export const people = [
   {
     name: 'Claudio Cucini',
     institution: 'National Biodiversity Future Center, Palermo, Italy',
+    country: 'Italy',
     lat: 38.1183,
     lng: 13.3691,
     published: true,
@@ -114,6 +127,7 @@ export const people = [
   {
     name: 'Liang-Wei Cui',
     institution: 'Southwest Forestry University',
+    country: 'China',
     lat: 25.064,
     lng: 102.7545,
     published: true,
@@ -121,6 +135,7 @@ export const people = [
   {
     name: 'Erich Diller',
     institution: 'Zoologische Staatssammlung München',
+    country: 'Germany',
     lat: 48.1646,
     lng: 11.4813,
     published: true,
@@ -128,6 +143,7 @@ export const people = [
   {
     name: 'Zhiqiang Fang',
     institution: 'Sichuan University',
+    country: 'China',
     lat: 30.6302,
     lng: 104.0898,
     published: true,
@@ -135,6 +151,7 @@ export const people = [
   {
     name: 'Daniel R. R. Fernandes',
     institution: 'National Institute of Amazonian Research',
+    country: 'Brazil',
     lat: -3.0973,
     lng: -59.9878,
     published: true,
@@ -142,6 +159,7 @@ export const people = [
   {
     name: 'Andres F. Herrera Florez',
     institution: 'Ludwig-Maximilians-University of Munich',
+    country: 'Germany',
     lat: 48.1508,
     lng: 11.5798,
     published: true,
@@ -149,6 +167,7 @@ export const people = [
   {
     name: 'Zdenek Faltýnek Fric',
     institution: 'Biology Centre of the Czech Academy of Sciences',
+    country: 'Czechia',
     lat: 48.9777,
     lng: 14.4476,
     published: true,
@@ -156,6 +175,7 @@ export const people = [
   {
     name: 'Rebecca Funari',
     institution: 'University of Siena',
+    country: 'Italy',
     lat: 43.3191,
     lng: 11.3328,
     published: true,
@@ -163,6 +183,7 @@ export const people = [
   {
     name: 'Neveen S. Gadallah',
     institution: 'Cairo University',
+    country: 'Egypt',
     lat: 30.0267,
     lng: 31.206,
     published: true,
@@ -170,13 +191,15 @@ export const people = [
   {
     name: 'Hugo F. Gante',
     institution: 'Royal Museum for Central Africa',
+    country: 'Belgium',
     lat: 50.8309,
-    lng: 54.51823,
+    lng: 4.5182,
     published: true,
   },
   {
     name: 'Hassan Ghahari',
     institution: 'Islamic Azad University',
+    country: 'Iran',
     lat: 35.7857,
     lng: 51.3171,
     published: true,
@@ -184,6 +207,7 @@ export const people = [
   {
     name: 'Madalene Giannotta',
     institution: 'Australian National University, CSIRO',
+    country: 'Australia',
     lat: -35.2753,
     lng: 149.1206,
     published: true,
@@ -191,6 +215,7 @@ export const people = [
   {
     name: 'Filippo di Giovanni',
     institution: 'University of Siena',
+    country: 'Italy',
     lat: 43.3191,
     lng: 11.3328,
     active: true,
@@ -202,6 +227,7 @@ export const people = [
   {
     name: 'Andrea Di Giulio',
     institution: 'University of Roma Tre',
+    country: 'Italy',
     lat: 41.8619,
     lng: 12.4795,
     published: true,
@@ -209,6 +235,7 @@ export const people = [
   {
     name: 'Mikhaila Gordon',
     institution: 'Iziko Museums of South Africa',
+    country: 'South Africa',
     lat: -33.9247,
     lng: 18.4205,
     published: true,
@@ -216,6 +243,7 @@ export const people = [
   {
     name: 'Victoria Heilman',
     institution: 'University of Central Florida',
+    country: 'United States',
     lat: 28.6015,
     lng: -81.2009,
     published: true,
@@ -223,6 +251,7 @@ export const people = [
   {
     name: 'Tapani Hopkins',
     institution: 'Zoological Museum of the University of Turku',
+    country: 'Finland',
     lat: 60.4551,
     lng: 22.2831,
     published: true,
@@ -230,6 +259,7 @@ export const people = [
   {
     name: 'Wenquian Hu',
     institution: 'Sichuan University',
+    country: 'China',
     lat: 30.6302,
     lng: 104.0898,
     published: true,
@@ -237,6 +267,7 @@ export const people = [
   {
     name: 'Wenquian Hu',
     institution: 'Southwest Minzu University',
+    country: 'China',
     lat: 30.6371,
     lng: 104.049,
     published: true,
@@ -244,6 +275,7 @@ export const people = [
   {
     name: 'Zhi-Pang Huang',
     institution: 'Institute of Eastern-Himalaya Biodiversity Research, Dali University',
+    country: 'China',
     lat: 25.6731,
     lng: 100.1574,
     published: true,
@@ -251,13 +283,15 @@ export const people = [
   {
     name: 'Dave Karlsson',
     institution: 'Station Linné, Ölands Skogsby',
+    country: 'Sweden',
     lat: 56.6192,
-    lng: 56.6192,
+    lng: 16.488,
     published: true,
   },
   {
     name: 'Dmitri R. Kasparyan',
     institution: 'Russian Academy of Sciences',
+    country: 'Russia',
     lat: 55.7108,
     lng: 37.5777,
     published: true,
@@ -265,6 +299,7 @@ export const people = [
   {
     name: 'Sandor Kelly',
     institution: 'University of Central Florida Collection of Arthropods',
+    country: 'United States',
     lat: 28.6015,
     lng: -81.2009,
     active: true,
@@ -275,6 +310,7 @@ export const people = [
   {
     name: 'Augustijn De Ketelaere',
     institution: 'Beernem, Belgium',
+    country: 'Belgium',
     lat: 51.1424,
     lng: 3.3377,
     active: true,
@@ -286,6 +322,7 @@ export const people = [
   {
     name: 'Andrey I. I. Khalaim',
     institution: 'Universidad Autónoma de Tamaulipas',
+    country: 'Mexico',
     lat: 23.7333,
     lng: -99.145,
     published: true,
@@ -293,6 +330,7 @@ export const people = [
   {
     name: 'Seraina Klopfstein',
     institution: 'Naturhistorisches Museum Basel',
+    country: 'Switzerland',
     lat: 47.5576,
     lng: 7.5903,
     published: true,
@@ -300,6 +338,7 @@ export const people = [
   {
     name: 'Janko Kolarov',
     institution: 'University of Plovdiv',
+    country: 'Bulgaria',
     lat: 42.1577,
     lng: 24.7135,
     published: true,
@@ -307,6 +346,7 @@ export const people = [
   {
     name: 'Alessandro R. Lima',
     institution: 'Universidade Federal de Minas Gerais',
+    country: 'Brazil',
     lat: -19.8669,
     lng: -43.9619,
     published: true,
@@ -314,6 +354,7 @@ export const people = [
   {
     name: 'Kangshan Mao',
     institution: 'Sichuan University',
+    country: 'China',
     lat: 30.6302,
     lng: 104.0898,
     published: true,
@@ -321,6 +362,7 @@ export const people = [
   {
     name: 'Abigail P. Martens',
     institution: 'South Dakota State University',
+    country: 'United States',
     lat: 44.3219,
     lng: -96.7846,
     published: true,
@@ -328,6 +370,7 @@ export const people = [
   {
     name: 'Koorosh McCormack',
     institution: 'University of Edinburgh',
+    country: 'United Kingdom',
     lat: 55.9445,
     lng: -3.1891,
     published: true,
@@ -335,6 +378,7 @@ export const people = [
   {
     name: 'Noah Meier',
     institution: 'Museum of Natural History Basel',
+    country: 'Switzerland',
     lat: 47.5576,
     lng: 7.5903,
     published: true,
@@ -342,6 +386,7 @@ export const people = [
   {
     name: 'István Mikó',
     institution: 'University of New Hampshire (UNH)',
+    country: 'United States',
     lat: 43.1353,
     lng: -70.9344,
     active: true,
@@ -355,6 +400,7 @@ export const people = [
   {
     name: 'Abbas Mohammadi-Khoramabadi',
     institution: 'Shiraz University',
+    country: 'Iran',
     lat: 29.7284,
     lng: 52.5873,
     published: true,
@@ -362,6 +408,7 @@ export const people = [
   {
     name: 'Andrés Moreira-Muñoz',
     institution: 'Pontificia Universidad Católica de Valparaíso',
+    country: 'Chile',
     lat: -33.0446,
     lng: -71.6125,
     published: true,
@@ -369,6 +416,7 @@ export const people = [
   {
     name: 'Louis Nastasi',
     institution: 'University of Iowa',
+    country: 'United States',
     lat: 41.6627,
     lng: -91.555,
     published: true,
@@ -376,6 +424,7 @@ export const people = [
   {
     name: 'Simon van Noort',
     institution: 'Iziko Museums of South Africa',
+    country: 'South Africa',
     lat: -33.9247,
     lng: 18.4205,
     active: true,
@@ -387,6 +436,7 @@ export const people = [
   {
     name: 'Alexander B. Orfinger',
     institution: 'Dalton State College',
+    country: 'United States',
     lat: 34.7749,
     lng: -85.0028,
     published: true,
@@ -394,6 +444,7 @@ export const people = [
   {
     name: 'Diego G. Pádua',
     institution: 'Universidad Católica del Maule',
+    country: 'Chile',
     lat: -35.4291,
     lng: -71.624,
     published: true,
@@ -401,6 +452,7 @@ export const people = [
   {
     name: 'Alessandra Pandolfi',
     institution: 'University of Central Florida',
+    country: 'United States',
     lat: 28.6015,
     lng: -81.2009,
     active: true,
@@ -411,6 +463,7 @@ export const people = [
   {
     name: 'Alexey Reshchikov',
     institution: 'University of Hong Kong',
+    country: 'Hong Kong',
     lat: 22.2837,
     lng: 114.1418,
     active: true,
@@ -423,6 +476,7 @@ export const people = [
   {
     name: 'Terry Reynolds',
     institution: 'Iziko Museums of South Africa',
+    country: 'South Africa',
     lat: -33.9247,
     lng: 18.4205,
     published: true,
@@ -430,6 +484,7 @@ export const people = [
   {
     name: 'Matthias Riedel',
     institution: 'Klinik Fallingbostel',
+    country: 'Germany',
     lat: 52.869,
     lng: 9.7059,
     published: true,
@@ -437,6 +492,7 @@ export const people = [
   {
     name: 'Michal Rindos',
     institution: 'Biology Centre of the Czech Academy of Sciences',
+    country: 'Czechia',
     lat: 48.9777,
     lng: 14.4477,
     published: true,
@@ -444,6 +500,7 @@ export const people = [
   {
     name: 'Pascal Rousse',
     institution: 'Muséum national d (’) Histoire naturelle, MNHN',
+    country: 'France',
     lat: 48.8417,
     lng: 2.3559,
     published: true,
@@ -451,6 +508,7 @@ export const people = [
   {
     name: 'Ilari E. Sääksjärvi',
     institution: 'University of Turku',
+    country: 'Finland',
     lat: 60.4542,
     lng: 22.2847,
     published: true,
@@ -458,6 +516,7 @@ export const people = [
   {
     name: 'Alvaro Doria dos Santos',
     institution: 'Federal University of Tocantins',
+    country: 'Brazil',
     lat: -10.1792,
     lng: -48.3598,
     active: true,
@@ -470,6 +529,7 @@ export const people = [
   {
     name: 'Bernardo F. Santos',
     institution: 'Museum für Naturkunde',
+    country: 'Germany',
     lat: 52.5306,
     lng: 13.3791,
     published: true,
@@ -477,6 +537,7 @@ export const people = [
   {
     name: 'Mark D. Scherz',
     institution: 'Natural History Museum of Denmark - University of Copenhagen',
+    country: 'Denmark',
     lat: 55.6874,
     lng: 12.5767,
     published: true,
@@ -484,6 +545,7 @@ export const people = [
   {
     name: 'Martin Schwarz',
     institution: 'Biodiversitätszentrum',
+    country: 'Austria',
     lat: 48.3372,
     lng: 14.3122,
     published: true,
@@ -491,6 +553,7 @@ export const people = [
   {
     name: 'Barbara Sharanowski',
     institution: 'University of Central Florida',
+    country: 'United States',
     lat: 28.6015,
     lng: -81.2009,
     active: true,
@@ -503,6 +566,7 @@ export const people = [
   {
     name: 'Mark R. Shaw',
     institution: 'National Museums of Scotland',
+    country: 'United Kingdom',
     lat: 55.9469,
     lng: -3.1905,
     published: true,
@@ -510,6 +574,7 @@ export const people = [
   {
     name: 'Scott R. Shaw',
     institution: 'University of Wyoming',
+    country: 'United States',
     lat: 41.3144,
     lng: -105.5807,
     published: true,
@@ -517,6 +582,7 @@ export const people = [
   {
     name: 'So Shimizu',
     institution: 'Kobe University',
+    country: 'Japan',
     lat: 34.7276,
     lng: 135.236,
     published: true,
@@ -524,6 +590,7 @@ export const people = [
   {
     name: 'Daniele Sommaggio',
     institution: 'University of Bologna',
+    country: 'Italy',
     lat: 44.4968,
     lng: 11.3523,
     active: true,
@@ -536,6 +603,7 @@ export const people = [
   {
     name: 'Tamara Spasojevic',
     institution: 'Naturhistorisches Museum Basel',
+    country: 'Switzerland',
     lat: 47.5576,
     lng: 7.5903,
     published: true,
@@ -543,6 +611,7 @@ export const people = [
   {
     name: 'Graham N. Stone',
     institution: 'University of Edinburgh',
+    country: 'United Kingdom',
     lat: 55.9445,
     lng: -3.1891,
     published: true,
@@ -550,6 +619,7 @@ export const people = [
   {
     name: 'Elijah Talamas',
     institution: 'The Florida State Collection of Arthropods (FSCA)',
+    country: 'United States',
     lat: 29.6344,
     lng: -82.3714,
     published: true,
@@ -557,6 +627,7 @@ export const people = [
   {
     name: 'Chang-Ti Tang',
     institution: 'University of Edinburgh',
+    country: 'United Kingdom',
     lat: 55.9445,
     lng: -3.1891,
     published: true,
@@ -564,6 +635,7 @@ export const people = [
   {
     name: 'Fabrizio Turrisi',
     institution: 'Natural History Museum La Specola',
+    country: 'Italy',
     lat: 43.7644,
     lng: 11.2468,
     published: true,
@@ -571,6 +643,7 @@ export const people = [
   {
     name: 'Marco Uliana',
     institution: 'Natural History Museum of Venice Giancarlo Ligabue',
+    country: 'Italy',
     lat: 45.4414,
     lng: 12.3282,
     published: true,
@@ -578,6 +651,7 @@ export const people = [
   {
     name: 'Oleksandr Varga',
     institution: 'Zoologische Staatssammlung München',
+    country: 'Germany',
     lat: 48.1646,
     lng: 11.4813,
     published: true,
@@ -585,6 +659,7 @@ export const people = [
   {
     name: 'Lars Vilhelmsen',
     institution: 'Natural History Museum of Denmark - University of Copenhagen',
+    country: 'Denmark',
     lat: 55.6874,
     lng: 12.5767,
     active: true,
@@ -596,6 +671,7 @@ export const people = [
   {
     name: 'Francisco Welter-Schultes',
     institution: 'Universität Göttingen',
+    country: 'Germany',
     lat: 51.5414,
     lng: 9.9376,
     published: true,
@@ -603,6 +679,7 @@ export const people = [
   {
     name: 'Wen Xiao',
     institution: 'Institute of Eastern-Himalaya Biodiversity Research, Dali University',
+    country: 'China',
     lat: 25.6731,
     lng: 100.1574,
     published: true,
@@ -610,6 +687,7 @@ export const people = [
   {
     name: 'Xia Yang',
     institution: 'Southwest Forestry University',
+    country: 'China',
     lat: 25.064,
     lng: 102.7545,
     published: true,
@@ -617,6 +695,7 @@ export const people = [
   {
     name: 'Matt Yoder',
     institution: 'Illinois Natural History Survey (INHS)',
+    country: 'United States',
     lat: 40.093,
     lng: -88.2399,
     active: true,
@@ -627,6 +706,7 @@ export const people = [
   {
     name: 'Alireza Zamani',
     institution: 'Zoological Museum of the University of Turku',
+    country: 'Finland',
     lat: 60.4551,
     lng: 22.2831,
     published: true,
@@ -634,6 +714,7 @@ export const people = [
   {
     name: 'Y. Miles Zhang',
     institution: 'University of Edinburgh',
+    country: 'United Kingdom',
     lat: 55.9445,
     lng: -3.1891,
     published: true,
@@ -641,8 +722,23 @@ export const people = [
   {
     name: 'Kees Zwakhals',
     institution: 'Arkel, Netherlands',
+    country: 'Netherlands',
     lat: 51.8636,
     lng: 4.9901,
     published: true,
+  },
+  {
+    name: 'Malcolm William Storey',
+    institution: 'Independent researcher, Wimborne',
+    country: 'United Kingdom',
+    lat: 50.7997,
+    lng: -1.9876,
+  },
+  {
+    name: 'Ying Zhu',
+    institution: 'Southwest Minzu University',
+    country: 'China',
+    lat: 30.6267,
+    lng: 104.0689,
   }
 ]

@@ -38,3 +38,36 @@ export function shortInstitution(aff = '') {
     ''
   ).trim()
 }
+
+// One English name per country, so the country list does not split
+// "USA" and "United States of America"
+const COUNTRY_ALIASES = {
+  usa: 'United States',
+  us: 'United States',
+  'u s a': 'United States',
+  'united states of america': 'United States',
+  uk: 'United Kingdom',
+  england: 'United Kingdom',
+  scotland: 'United Kingdom',
+  wales: 'United Kingdom',
+  'great britain': 'United Kingdom',
+  'u k': 'United Kingdom',
+  brasil: 'Brazil',
+  peru: 'Peru',
+  mexico: 'Mexico',
+  'czech republic': 'Czechia',
+  'people s republic of china': 'China',
+  'pr china': 'China',
+  'p r china': 'China',
+  'republic of korea': 'South Korea',
+  'korea': 'South Korea',
+  'russian federation': 'Russia',
+  turkiye: 'Turkey',
+  'the netherlands': 'Netherlands',
+  'iran islamic republic of': 'Iran'
+}
+export function normalizeCountry(c = '') {
+  const t = String(c).replace(/\d+/g, '').trim()
+  if (!t) return ''
+  return COUNTRY_ALIASES[fold(t)] || t
+}

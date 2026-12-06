@@ -4,6 +4,7 @@
     "name": "Mabel Alvarado",
     "institution": "Museo de Historia Natural",
     "affiliation": "Departamento de Entomología, Museo de Historia Natural, UNMSM. Av. Arenales 1256 Jesús María, Lima 14, Perú",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -13,6 +14,7 @@
     "name": "Rodrigo O. Araujo",
     "institution": "Laboratorio de Entomología General y Aplicada",
     "affiliation": "Laboratorio de Entomología General y Aplicada; Centro de Investigación de Estudios Avanzados del Maule; Universidad Católica del Maule; Avenida San Miguel; 3605; Talca; Chile",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -22,6 +24,7 @@
     "name": "Diana Carolina Arias-Penna",
     "institution": "Independent Researcher",
     "affiliation": "Independent Researcher, Bogotá D.C., Colombia",
+    "country": "Colombia",
     "papers": 1,
     "lat": 4.2835,
     "lng": -74.1754,
@@ -32,6 +35,7 @@
     "name": "Davide Badano",
     "institution": "University of Siena",
     "affiliation": "University of Siena, Siena, Italy, University of Siena, Siena, Italy",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -41,6 +45,7 @@
     "name": "Alena Sucháčková Bartoňová",
     "institution": "Biology Centre of the Czech Academy of Sciences",
     "affiliation": "Department of Biodiversity and Conservation Biology, Institute of Entomology, Biology Centre of the Czech Academy of Sciences, Branisovska 31, Ceske Budejovice, CZ-37005, Czech Republic",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -50,6 +55,7 @@
     "name": "Andrew Bennett",
     "institution": "Canadian National Collection of Insects",
     "affiliation": "Canadian National Collection of Insects, Arachnids and Nematodes, Agriculture and Agri-Food Canada, Ottawa, Ontario, Canada",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -59,6 +65,7 @@
     "name": "Gavin R. Broad",
     "institution": "The Natural History Museum",
     "affiliation": "The Natural History Museum, Cromwell Road, London, United Kingdom",
+    "country": "",
     "papers": 3,
     "lat": null,
     "lng": null
@@ -68,6 +75,7 @@
     "name": "Giovanni Burgio",
     "institution": "University of Bologna",
     "affiliation": "Department of Agricultural and Food Sciences, University of Bologna, Bologna, Italy",
+    "country": "Italy",
     "papers": 1,
     "lat": 44.4983,
     "lng": 11.3545,
@@ -78,6 +86,7 @@
     "name": "Buntika A. Butcher",
     "institution": "Chulalongkorn University",
     "affiliation": "Center of Excellence in Integrative Insect Ecology, Department of Biology, Faculty of Science, Chulalongkorn University, Bangkok, Thailand",
+    "country": "Thailand",
     "papers": 1,
     "lat": 13.7431,
     "lng": 100.5329,
@@ -88,6 +97,7 @@
     "name": "Stefano Cantone",
     "institution": "University of Roma Tre",
     "affiliation": "University of Roma Tre, Rome, Italy",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -97,6 +107,7 @@
     "name": "James M. Carpenter",
     "institution": "American Museum of Natural History",
     "affiliation": "Division of Invertebrate Zoology, American Museum of Natural History, New York, NY, 10024, USA",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -106,6 +117,7 @@
     "name": "Brandon Claridge",
     "institution": "Utah State University",
     "affiliation": "Utah State University, Department of Biology Utah State University 5305 Old Main Hill, Logan, UT, 84322, USA",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -115,6 +127,7 @@
     "name": "Claudio Cucini",
     "institution": "University of Siena",
     "affiliation": "University of Siena, Siena, Italy, University of Siena, Siena, Italy",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -124,6 +137,7 @@
     "name": "Augustijn De Ketelaere",
     "institution": "Utah State University",
     "affiliation": "Department of Biology, Utah State University, 5305 Old Main Hill, Logan, UT, 84322, USA",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -133,6 +147,7 @@
     "name": "Filippo Di Giovanni",
     "institution": "University of Siena",
     "affiliation": "University of Siena, Siena, Italy, University of Siena, Siena, Italy",
+    "country": "",
     "papers": 6,
     "lat": null,
     "lng": null
@@ -142,6 +157,7 @@
     "name": "Andrea Di Giulio",
     "institution": "University of Roma Tre",
     "affiliation": "University of Roma Tre, Rome, Italy",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -151,6 +167,7 @@
     "name": "Erich Diller",
     "institution": "Zoologische Staatssammlung München",
     "affiliation": "Zoologische Staatssammlung München, Munich, Germany",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -160,6 +177,7 @@
     "name": "Zhiqiang Fang",
     "institution": "Emeishan Biodiversity Observation and Research Station of Sichuan Province",
     "affiliation": "Emeishan Biodiversity Observation and Research Station of Sichuan Province; Sichuan Provincial Academy of Natural Resources Sciences; Leshan; China",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -169,6 +187,7 @@
     "name": "Daniell R. R. Fernandes",
     "institution": "Instituto Nacional de Pesquisas da Amazônia",
     "affiliation": "Instituto Nacional de Pesquisas da Amazônia; Coordenação de Biodiversidade; Av. André Araújo; 2936; 69067-375; Aleixo; Manaus; AM; Brazil",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -178,6 +197,7 @@
     "name": "Zdenek Faltýnek Fric",
     "institution": "Biology Centre of the Czech Academy of Sciences",
     "affiliation": "Department of Biodiversity and Conservation Biology, Institute of Entomology, Biology Centre of the Czech Academy of Sciences, Branisovska 31, Ceske Budejovice, CZ-37005, Czech Republic",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -187,6 +207,7 @@
     "name": "Rebecca Funari",
     "institution": "University of Siena",
     "affiliation": "University of Siena, Siena, Italy, University of Siena, Siena, Italy",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -196,6 +217,7 @@
     "name": "Hugo F. Gante",
     "institution": "cE3c—Center for Ecology",
     "affiliation": "cE3c—Center for Ecology, Evolution and Environmental Changes, Universidade de Lisboa, Lisboa, Portugal;8 Department of Biology, KU Leuven, Section Ecology, Evolution and Biodiversity Conservation, Charles Deberiotstraat 32 box 2439, Leuven, B-3000, Belgium;9 Royal Museum for Central Africa, Leuvensesteenweg 17, Tervuren, 3080, Belgium",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -205,6 +227,7 @@
     "name": "Mostafa Ghafouri Moghaddam",
     "institution": "Universiti Kebangsaan Malaysia",
     "affiliation": "Center for Insect Systematics, Department of Biological Sciences and Biotechnology, Faculty of Science and Technology, Universiti Kebangsaan Malaysia, Bangi, Selangor, Malaysia",
+    "country": "Malaysia",
     "papers": 1,
     "lat": 2.9241,
     "lng": 101.7812,
@@ -215,6 +238,7 @@
     "name": "Madalene Giannotta",
     "institution": "The University of Adelaide",
     "affiliation": "ACEBB, The University of Adelaide, Australia",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -224,6 +248,7 @@
     "name": "Mikhaila Gordon",
     "institution": "South African Museum",
     "affiliation": "Research and Exhibitions Department, South African Museum, Iziko Museums of South Africa, Cape Town, South Africa",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -233,6 +258,7 @@
     "name": "Minoo Heidari Latibari",
     "institution": "Chulalongkorn University",
     "affiliation": "Bee and Spider Research Lab, Center of Excellence in Integrative Insect Ecology, Department of Biology, Faculty of Science, Chulalongkorn University, Bangkok, Thailand",
+    "country": "Thailand",
     "papers": 1,
     "lat": 13.7431,
     "lng": 100.5329,
@@ -243,6 +269,7 @@
     "name": "Victoria Heilman",
     "institution": "University of Central Florida",
     "affiliation": "Department of Biology, University of Central Florida, Orlando, FL, USA",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -252,6 +279,7 @@
     "name": "Andres F. Herrera Florez",
     "institution": "Ludwig-Maximilians-University of Munich",
     "affiliation": "Department of Biology, Ludwig-Maximilians-University of Munich, Germany",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -261,6 +289,7 @@
     "name": "Tapani Hopkins",
     "institution": "Zoological Museum",
     "affiliation": "Zoological Museum, Biodiversity Unit, University of Turku, Turku, Finland",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -270,6 +299,7 @@
     "name": "Wenqian Hu",
     "institution": "Key Laboratory of Bio-Resources and Eco-Environment of Ministry of Education",
     "affiliation": "Key Laboratory of Bio-Resources and Eco-Environment of Ministry of Education; College of Life Sciences; State Key Laboratory of Hydraulics and Mountain River Engineering; Sichuan University; Chengdu; China",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -279,6 +309,7 @@
     "name": "Zhi-Pang Huang",
     "institution": "Dali University",
     "affiliation": "Institute of Eastern-Himalaya Biodiversity Research, Dali University, Yunnan, P.R. China",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -288,6 +319,7 @@
     "name": "Dave Karlsson",
     "institution": "Station Linné",
     "affiliation": "Station Linné, Ölands Skogsby, Färjestaden, Sweden",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -297,6 +329,7 @@
     "name": "Andrey I. I. Khalaim",
     "institution": "Universidad Autónoma de Tamaulipas",
     "affiliation": "Universidad Autónoma de Tamaulipas, Cd. Victoria, Mexico, Universidad Autónoma de Tamaulipas, Cd. Victoria, Mexico; Russian Academy of Sciences, St. Petersburg, Russia, Russian Academy of Sciences, St. Petersburg, Russia",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -306,6 +339,7 @@
     "name": "Seraina Klopfstein",
     "institution": "Naturhistorisches Museum Basel",
     "affiliation": "Naturhistorisches Museum Basel, Basel, Switzerland; University of Bern, Institute of Ecology and Evolution, Bern, Switzerland",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -315,6 +349,7 @@
     "name": "Alessandro R. Lima",
     "institution": "Instituto de Ciências Biológicas",
     "affiliation": "Centro de Coleções Taxonômicas, Instituto de Ciências Biológicas, Universidade Federal de Minas Gerais, Brazil",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -324,6 +359,7 @@
     "name": "Kangshan Mao",
     "institution": "Key Laboratory of Bio-Resources and Eco-Environment of Ministry of Education",
     "affiliation": "Key Laboratory of Bio-Resources and Eco-Environment of Ministry of Education; College of Life Sciences; State Key Laboratory of Hydraulics and Mountain River Engineering; Sichuan University; Chengdu; China",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -333,6 +369,7 @@
     "name": "Abigail P. Martens",
     "institution": "South Dakota State University",
     "affiliation": "Department of Agronomy, Horticulture, and Plant Science, South Dakota State University, Brookings, SD 57007, USA",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -342,6 +379,7 @@
     "name": "Koorosh McCormack",
     "institution": "Key Laboratory of Bio-Resources and Eco-Environment of Ministry of Education",
     "affiliation": "Key Laboratory of Bio-Resources and Eco-Environment of Ministry of Education; College of Life Sciences; State Key Laboratory of Hydraulics and Mountain River Engineering; Sichuan University; Chengdu; China; Institute of Ecology and Evolution; Ashworth Laboratories; University of Edinburgh; Edinburgh; UK",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -351,6 +389,7 @@
     "name": "Noah Meier",
     "institution": "Naturhistorisches Museum Basel",
     "affiliation": "Naturhistorisches Museum Basel, Basel, Switzerland",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -360,6 +399,7 @@
     "name": "István Mikó",
     "institution": "University of New Hampshire",
     "affiliation": "Don Chandler Entomological Collection, University of New Hampshire, Durham, NH, United States of America",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -369,6 +409,7 @@
     "name": "Andrés Moreira-Muñoz",
     "institution": "Instituto de Geografía",
     "affiliation": "Instituto de Geografía; Pontificia Universidad Católica de Valparaíso; Avenida Brasil 2241; Valparaíso; Chile",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -378,6 +419,7 @@
     "name": "Alexander B. Orfinger",
     "institution": "University of Florida",
     "affiliation": "Department of Entomology and Nematology, University of Florida, Gainesville, FL 32611, USA;5 Center for Water Resources, Florida A&M University, Tallahassee, FL 32301, USA",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -387,6 +429,7 @@
     "name": "Diego G. Pádua",
     "institution": "Laboratorio de Entomología General y Aplicada",
     "affiliation": "Laboratorio de Entomología General y Aplicada; Centro de Investigación de Estudios Avanzados del Maule; Universidad Católica del Maule; Avenida San Miguel; 3605; Talca; Chile",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -396,6 +439,7 @@
     "name": "Martina Parrilli",
     "institution": "University of Bologna",
     "affiliation": "Department of Agricultural and Food Sciences, University of Bologna, Bologna, Italy",
+    "country": "Italy",
     "papers": 1,
     "lat": 44.4983,
     "lng": 11.3545,
@@ -406,6 +450,7 @@
     "name": "Alexey Reshchikov",
     "institution": "Sun Yat-sen University",
     "affiliation": "State Key Laboratory of Biocontrol, Ecology and Evolution, School of Life Sciences,Sun Yat-sen University, Guangzhou 510275, Guangdong, China",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -415,6 +460,7 @@
     "name": "Terry Reynolds",
     "institution": "South African Museum",
     "affiliation": "Research and Exhibitions Department, South African Museum, Iziko Museums of South Africa, Cape Town, South Africa; Agricultural Research Council–Plant Health and Protection, Biosystematics, Pretoria, South Africa",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -424,6 +470,7 @@
     "name": "Matthias Riedel",
     "institution": "",
     "affiliation": "",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -433,6 +480,7 @@
     "name": "Michal Rindos",
     "institution": "Biology Centre of the Czech Academy of Sciences",
     "affiliation": " Biology Centre of the Czech Academy of Sciences, Institute of Entomology Ceske Budejovice, Czech Republic; Faculty of Science, University of South Bohemia, Ceske Budejovice, Czech Republic",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -442,6 +490,7 @@
     "name": "Pascal Rousse",
     "institution": "Muséum national d’Histoire naturelle",
     "affiliation": "Muséum national d’Histoire naturelle, 45 rue Buffon, 75005 Paris, France",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -451,6 +500,7 @@
     "name": "Ilari E. Sääksjärvi",
     "institution": "20014 University of Turku",
     "affiliation": "Biodiversity Unit, 20014 University of Turku, Finland",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -460,6 +510,7 @@
     "name": "Alvaro Doria dos Santos",
     "institution": "Universidade Federal Do Tocantins",
     "affiliation": "Universidade Federal Do Tocantins, Porto Nacional, Tocantins, TO, Brasil",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -469,6 +520,7 @@
     "name": "Bernardo F. Santos",
     "institution": "National Museum of Natural History",
     "affiliation": "Department of Entomology, National Museum of Natural History, 10th Street & Constitution Ave. NW, Washington, DC 20560, USA",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -478,6 +530,7 @@
     "name": "Mark D. Scherz",
     "institution": "Natural History Museum of Denmark",
     "affiliation": "Natural History Museum of Denmark, University of Copenhagen, Copenhagen, 1350, Denmark",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -487,6 +540,7 @@
     "name": "Martin Schwarz",
     "institution": "Biodiversitätszentrum Linz",
     "affiliation": "Biodiversitätszentrum Linz, Linz, Austria",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -496,6 +550,7 @@
     "name": "Barbara J. Sharanowski",
     "institution": "University of Central Florida",
     "affiliation": "Department of Biology, University of Central Florida, Orlando, Florida, United States of America",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -505,6 +560,7 @@
     "name": "Mark R. Shaw",
     "institution": "National Museums of Scotland",
     "affiliation": "National Museums of Scotland, Chambers Street, Edinburgh EH1 1JF, U.K.",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -514,6 +570,7 @@
     "name": "So Shimizu",
     "institution": "Kobe University",
     "affiliation": "Laboratory of Insect Biodiversity and Ecosystem Science, Kobe University, Rokkodaicho 1–1, Nada, Kobe, Hyogo 657–8501, Japan",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -523,6 +580,7 @@
     "name": "Daniele Sommaggio",
     "institution": "University of Bologna",
     "affiliation": "Department of Agricultural and Food Sciences, University of Bologna, Bologna, Italy",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -532,6 +590,7 @@
     "name": "Tamara Spasojevic",
     "institution": "Naturhistorisches Museum Basel",
     "affiliation": "Naturhistorisches Museum Basel, Basel, Switzerland; University of Bern, Institute of Ecology and Evolution, Bern, Switzerland; Naturhistorisches Museum Wien, Wien, Austria",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -541,6 +600,7 @@
     "name": "Graham N. Stone",
     "institution": "Institute of Ecology and Evolution",
     "affiliation": "Institute of Ecology and Evolution; Ashworth Laboratories; University of Edinburgh; Edinburgh; UK",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -550,6 +610,7 @@
     "name": "Malcolm William Storey",
     "institution": "Wimborne",
     "affiliation": "Wimborne, England, United Kingdom",
+    "country": "United Kingdom",
     "papers": 1,
     "lat": 51.4268,
     "lng": 0.1096,
@@ -560,6 +621,7 @@
     "name": "Elijah J. Talamas",
     "institution": "Florida Department of Agriculture and Consumer Services",
     "affiliation": "Division of Plant Industry, Florida Department of Agriculture and Consumer Services, Gainesville, FL, United States of America",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -569,6 +631,7 @@
     "name": "Chang-Ti Tang",
     "institution": "Institute of Ecology and Evolution",
     "affiliation": "Institute of Ecology and Evolution; Ashworth Laboratories; University of Edinburgh; Edinburgh; UK",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -578,6 +641,7 @@
     "name": "Carlo Tassini",
     "institution": "University of Bologna",
     "affiliation": "Department of Agricultural and Food Sciences, University of Bologna, Bologna, Italy",
+    "country": "Italy",
     "papers": 1,
     "lat": 44.4983,
     "lng": 11.3545,
@@ -588,6 +652,7 @@
     "name": "Daniele Torreggiani",
     "institution": "University of Bologna",
     "affiliation": "Department of Agricultural and Food Sciences, University of Bologna, Bologna, Italy",
+    "country": "Italy",
     "papers": 1,
     "lat": 44.4983,
     "lng": 11.3545,
@@ -598,6 +663,7 @@
     "name": "Fabrizio Turrisi",
     "institution": "Via Cristoforo Colombo 8",
     "affiliation": "Via Cristoforo Colombo 8, 95030, Pedara, Catania, Italy",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -607,6 +673,7 @@
     "name": "Marco Uliana",
     "institution": "Museo di Storia Naturale di Venezia Giancarlo Ligabue",
     "affiliation": "Museo di Storia Naturale di Venezia Giancarlo Ligabue, S. Croce 1730, 30135 Venezia",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -616,6 +683,7 @@
     "name": "Simon van Noort",
     "institution": "South African Museum",
     "affiliation": "Research and Exhibitions Department, South African Museum, Iziko Museums of South Africa, Cape Town, South Africa; Department of Biological Sciences, University of Cape Town, Cape Town, South Africa",
+    "country": "",
     "papers": 3,
     "lat": null,
     "lng": null
@@ -625,6 +693,7 @@
     "name": "Oleksandr Varga",
     "institution": "I.I. Schmalhausen Institute of Zoology of National Academy of Sciences of Ukraine",
     "affiliation": "I.I. Schmalhausen Institute of Zoology of National Academy of Sciences of Ukraine, Kyiv, Ukraine",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -634,6 +703,7 @@
     "name": "Lars Vilhelmsen",
     "institution": "Natural History Museum of Denmark",
     "affiliation": "Natural History Museum of Denmark, SCIENCE, University of Copenhagen, Copenhagen, Denmark",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -643,6 +713,7 @@
     "name": "Francisco Welter-Schultes",
     "institution": "Abteilung Evolution und Biodiversität der Tiere und Zoologisches Museum",
     "affiliation": "Abteilung Evolution und Biodiversität der Tiere und Zoologisches Museum, Universität Göttingen, Göttingen, Germany",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -652,6 +723,7 @@
     "name": "Wen Xiao",
     "institution": "Dali University",
     "affiliation": "Institute of Eastern-Himalaya Biodiversity Research, Dali University, Yunnan, P.R. China",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -661,6 +733,7 @@
     "name": "Salmah Yaakop",
     "institution": "Universiti Kebangsaan Malaysia",
     "affiliation": "Center for Insect Systematics, Department of Biological Sciences and Biotechnology, Faculty of Science and Technology, Universiti Kebangsaan Malaysia, Bangi, Selangor, Malaysia",
+    "country": "Malaysia",
     "papers": 1,
     "lat": 2.9241,
     "lng": 101.7812,
@@ -671,6 +744,7 @@
     "name": "Xia Yang",
     "institution": "Southwest Forestry University",
     "affiliation": "Faculty of Biodiversity Conservation, Key Laboratory of Extremely Small Populations of Wildlife in Yunnan, Southwest Forestry University, Kunming 650224, P. R. China",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -680,6 +754,7 @@
     "name": "Alireza Zamani",
     "institution": "Zoological Museum",
     "affiliation": "Zoological Museum, Biodiversity Unit, University of Turku, 20500 Turku, Finland",
+    "country": "",
     "papers": 2,
     "lat": null,
     "lng": null
@@ -689,6 +764,7 @@
     "name": "Y. Miles Zhang",
     "institution": "Key Laboratory of Bio-Resources and Eco-Environment of Ministry of Education",
     "affiliation": "Key Laboratory of Bio-Resources and Eco-Environment of Ministry of Education; College of Life Sciences; State Key Laboratory of Hydraulics and Mountain River Engineering; Sichuan University; Chengdu; China; Institute of Ecology and Evolution; Ashworth Laboratories; University of Edinburgh; Edinburgh; UK",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null
@@ -698,6 +774,7 @@
     "name": "Ying Zhu",
     "institution": "Institute of Qinghai-Tibetan Plateau",
     "affiliation": "Institute of Qinghai-Tibetan Plateau; Southwest Minzu University; Chengdu; China",
+    "country": "",
     "papers": 1,
     "lat": null,
     "lng": null

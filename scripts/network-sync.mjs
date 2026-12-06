@@ -22,7 +22,7 @@ const dryRun = process.argv.includes('--dry-run')
 const ME = /^dal pos$/i
 
 const { people } = await import(pathToFileURL(path.join(DIR, 'people.js')).href)
-const { authorKey, nameKeys, shortInstitution } = await import(pathToFileURL(path.join(DIR, 'match.js')).href)
+const { authorKey, nameKeys, shortInstitution, normalizeCountry } = await import(pathToFileURL(path.join(DIR, 'match.js')).href)
 
 // Co-authors from the papers, newest paper first
 const papers = []
@@ -58,8 +58,8 @@ async function locate(affiliation) {
   for (const t of [...new Set(tries)]) {
     await new Promise((r) => setTimeout(r, 1100)) // Nominatim asks for 1 request per second
     try {
-      const hit = (await getJson(`https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${encodeURIComponent(t)}`))[0]
-      if (hit) return { lat: +Number(hit.lat).toFixed(4), lng: +Number(hit.lon).toFixed(4), locatedBy: t }
+      const hit = (await getJson(`https://nominatim.openstreetmap.org/search?format=json&limit=1&addressdetails=1&accept-language=en&q=${encodeURIComponent(t)}`))[0]
+      if (hit) return { lat: +Number(hit.lat).toFixed(4), lng: +Number(hit.lon).toFixed(4), country: normalizeCountry(hit.address?.country), locatedBy: t }
     } catch {
       /* try the next */
     }
@@ -77,6 +77,7 @@ for (const c of found.values()) {
     name: prev?.name || c.name,
     institution: shortInstitution(c.affiliation) || prev?.institution || '',
     affiliation: c.affiliation,
+    country: prev?.country || '', // from OpenStreetMap when the person is placed on the map
     papers: c.papers,
     lat: prev?.lat ?? null,
     lng: prev?.lng ?? null,
@@ -88,7 +89,7 @@ for (const c of found.values()) {
     else if (!dryRun) {
       const hit = await locate(c.affiliation)
       if (hit) {
-        Object.assign(entry, hit)
+        Object.assign(entry, hit, { country: hit.country || entry.country })
         added.push(`${entry.name} — ${entry.institution} (${hit.locatedBy})`)
       } else missing.push(`${entry.name} (${entry.institution})`)
     } else added.push(`${entry.name} — ${entry.institution} (would look up)`)
